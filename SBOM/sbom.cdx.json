@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gperftools/gperftools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "gperftools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gperftools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.17.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0edb0a38ad7799c3f450424b6055cab9f8f810444d5a609e39a1385878240f28"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "35a3552880887ad594682433b3ae12d29573da7e0a6c758bbd1b17d52a642d1b"
+        }
+      ],
+      "purl": "pkg:rpm/gperftools@2.17.2-1",
+      "type": "library",
+      "version": "2.17.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bb172a54312f623b53d8b94cab040248c559decdb87574ed873e80b516e6e8eb"
+        }
+      ],
+      "name": "gperftools-2.17.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "gperftools-2.17.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gperftools-2.17.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "350806f49732fa1d05219b8f07a062da5ef0211f84b5635a59fab96b7731ef29"
+        }
+      ],
+      "name": "gperftools-2.17-disable-generic-dynamic-tls.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/gperftools/raw/rawhide/f/gperftools-2.17-disable-generic-dynamic-tls.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gperftools-2.17-disable-generic-dynamic-tls.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/gperftools/gperftools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "gperftools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gperftools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.17.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0edb0a38ad7799c3f450424b6055cab9f8f810444d5a609e39a1385878240f28"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "35a3552880887ad594682433b3ae12d29573da7e0a6c758bbd1b17d52a642d1b"
+        }
+      ],
+      "purl": "pkg:rpm/gperftools@2.17.2-1",
+      "type": "library",
+      "version": "2.17.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

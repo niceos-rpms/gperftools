@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "gperftools",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.17.2-1",
+        "old": "2.17.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "gperftools",
+        "old": "gperftools"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.17.2",
+        "old": "2.17.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "gperftools-2.17-disable-generic-dynamic-tls.patch",
+        "gperftools-2.17.2.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "0edb0a38ad7799c3f450424b6055cab9f8f810444d5a609e39a1385878240f28",
+      "exists_in_core": true,
+      "new_sha256": "0edb0a38ad7799c3f450424b6055cab9f8f810444d5a609e39a1385878240f28",
+      "old_lock_sha256": "0edb0a38ad7799c3f450424b6055cab9f8f810444d5a609e39a1385878240f28"
+    },
+    "spec_file": "gperftools.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "gperftools",
+  "run_id": "20260427T175349Z"
+}

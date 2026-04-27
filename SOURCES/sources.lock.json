@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "gperftools-2.17.2.tar.gz",
+      "gost12": "22bd2141a129859df4fbecd900425362169e80c1d02b4aa35dde57a9700ca6c9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gperftools-2.17.2.tar.gz",
+      "remote_url": null,
+      "sha256": "bb172a54312f623b53d8b94cab040248c559decdb87574ed873e80b516e6e8eb",
+      "size": 2815669,
+      "token": "gperftools-2.17.2.tar.gz",
+      "wanted": "gperftools-2.17.2.tar.gz"
+    },
+    {
+      "dst_name": "gperftools-2.17-disable-generic-dynamic-tls.patch",
+      "gost12": "44d8f81974514a01ae5c4e9c84ba5dc2857342e5dc5d26de4dc5b851daca0374",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "gperftools-2.17-disable-generic-dynamic-tls.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/gperftools/raw/rawhide/f/gperftools-2.17-disable-generic-dynamic-tls.patch",
+      "sha256": "350806f49732fa1d05219b8f07a062da5ef0211f84b5635a59fab96b7731ef29",
+      "size": 1553,
+      "token": "https://src.fedoraproject.org/rpms/gperftools/raw/rawhide/f/gperftools-2.17-disable-generic-dynamic-tls.patch",
+      "wanted": "gperftools-2.17-disable-generic-dynamic-tls.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gperftools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.17.2-1",
+    "name": "gperftools",
+    "release": "1",
+    "version": "2.17.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gperftools.spec",
+    "gost12": "bbdc75f60fabb1cbd5fb5654471fa09035669c1b9c566df4a0d6d45a0f3397f3",
+    "preprocessed_sha256": "c8bab4b53124c4eef4d3348c105ec2054495d190146c92002b641165c1e0637f",
+    "sha256": "0edb0a38ad7799c3f450424b6055cab9f8f810444d5a609e39a1385878240f28"
+  }
+}
